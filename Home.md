@@ -2,4 +2,4 @@
 <br/>
 Журнал [09-752](https://docs.google.com/spreadsheets/d/1pwb3GyyO6W2NeSBlQsniSPTyTPiiVcVd0AxXI_vYOFw/edit?usp=sharing)
 <br/>
-Журнал [09-753](https://docs.google.com/spreadsheets/d/1LH9TfmLIMAR5Pa8Cw2vMj62gsyLLG6h0G6NCXFNeu9I/edit?usp=sharing)
+Журнал [09-753](https://docs.google.com/spreadsheets/d/1Vo5ss0TIwiZwMbYqwzpKqQCoplzTO89qKTcJlenDYgs/edit?usp=sharing)
